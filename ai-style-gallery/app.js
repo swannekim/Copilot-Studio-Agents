@@ -43,7 +43,7 @@ const STYLES = [
   { n: 34, en: "Coquette", ko: "코케트", cat: "Aesthetic Cores", desc: "Ultra-feminine romanticised girlhood — bows, lace, soft pink and dreamy delicate lighting." },
   { n: 35, en: "Blokecore", ko: "블로크코어", cat: "Aesthetic Cores", desc: "Retro football-jersey casual — terrace-culture sportswear with a nostalgic lad-next-door vibe." },
   { n: 36, en: "Cottagecore", ko: "코티지코어", cat: "Aesthetic Cores", desc: "Romanticised rural life: linen, wildflowers, fresh bread and endless golden-hour warmth." },
-  { n: 37, en: "Office Siren", ko: "오피스 사이렌", cat: "Aesthetic Cores", desc: "Sleek 90s corporate-glam — thin frames, pencil skirts and a sharp, sultry boardroom edge." },
+  { n: 37, en: "Gorpcore / Trail Editorial", ko: "고프코어 / 트레일 에디토리얼", cat: "Aesthetic Cores", desc: "Outdoor magazine portrait with crisp mountain daylight, pine-green and slate tones, subtle trail-map textures, and a pop of burnt orange." },
 
   // ---------- Editorial / fashion / photography ----------
   { n: 38, en: "90s Magazine Cover", ko: "90년대 잡지 커버", cat: "Editorial & Photography", desc: "Glossy retro magazine front with bold cover lines, a masthead and high-fashion studio polish." },
@@ -159,7 +159,7 @@ const SWATCHES = {
   34: "linear-gradient(135deg,#ffd9e6,#ffeef4 55%,#f7c5d9)",
   35: "linear-gradient(135deg,#1e6f3a,#2e8b57 50%,#e8e8e8)",
   36: "linear-gradient(135deg,#e7c98f,#d8a657 50%,#8aa15a)",
-  37: "linear-gradient(135deg,#0f0f12,#3a3a44 55%,#b02a37)",
+  37: "linear-gradient(135deg,#243c2e,#5e717a 65%,#bd5e34)",
   38: "linear-gradient(135deg,#ff2e63,#ffd23f 50%,#08d9d6)",
   39: "linear-gradient(135deg,#111111,#555555 50%,#e9e2d0)",
   40: "linear-gradient(135deg,#2b2b2b,#5a5a5a 50%,#ff6a00)",
